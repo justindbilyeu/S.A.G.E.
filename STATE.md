@@ -1,28 +1,30 @@
 # Project state
 
-Date: 2026-12-19
-Phase: discovery / experiment design
-Status: no implementation or executed benchmark.
+Date: 2026-12-20
+Phase: synthesis / experiment design
+Status: ten historical repository reviews consolidated; no implementation or executed S.A.G.E. benchmark.
 
 ## Decisions
-- Use S.A.G.E. as the project name without inventing an acronym.
-- Keep the project model-independent.
-- Start with verified corrective memory as a candidate, not a commitment.
-- Preserve existing license and historical repositories.
-- Do not publish private conversation material or credentials.
+- Retain S.A.G.E. name, model independence, human authority and existing license.
+- End broad repository archaeology for now. No historical project is entitled to integration.
+- Verified corrective memory is the first candidate mechanism, not a committed architecture.
+- Use this repository as durable public project state; keep raw conversation archives private.
+- Historical retrieval is selective, not complete transcript access. Owner intends to obtain a conversation export; receipt and completeness are unverified.
 - Human owner delegated repository development; destructive actions and spending require separate approval.
+- No private conversations, credentials, personal identifiers from archives, or unreviewed derived examples in public commits.
 
 ## Next actions
-1. Continue read-only portfolio inspection, starting with AutKompute.
-2. Survey existing agent memory and reflection baselines.
-3. Specify a small reproducible benchmark with held-out recurring failure mechanisms, equal budgets, and task-success and cost metrics.
-4. Test a plain checklist before building a dedicated memory runtime.
-5. Proceed only if the added mechanism demonstrates incremental value.
+1. Survey existing agent memory, reflection, retrieval and checklist baselines.
+2. If a private archive is supplied, inspect its format and coverage, establish local-only processing and extract candidate failure mechanisms with source traceability. Do not block initial synthetic instrument checks on archive availability.
+3. Refine SAGE-EXP-001 draft: objective scoring, held-out tasks, equal budgets, baseline parity, sample-size justification and stopping rules.
+4. Validate scoring on known-answer synthetic cases before model evaluation.
+5. Test simple baselines before implementing a dedicated memory runtime; abandon complexity if no incremental benefit.
 
 ## Open questions
-- Which failure classes recur often enough to justify persistent memory?
-- Can a simple checklist perform equally well?
-- How should correction applicability and supersession be represented?
-- What execution environment and model access are available?
+- Which failure mechanisms recur and can be objectively scored?
+- Does evidence-linked memory outperform equally informative plain text?
+- How should applicability, supersession and misleading memory be tested?
+- What model access, execution environment and budget are available?
+- Can existing tools satisfy the entire objective?
 
-This file is a handoff record, not a claim of autonomous background activity. Update it when evidence or decisions change.
+This is a handoff record, not a claim of autonomous background activity.
