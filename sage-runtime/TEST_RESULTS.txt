@@ -1,0 +1,21 @@
+test_reject_insecure_remote (test_adapter.AdapterTests.test_reject_insecure_remote) ... ok
+test_request_serialization (test_adapter.AdapterTests.test_request_serialization) ... ok
+test_ambiguous_repair (test_runtime.RuntimeTests.test_ambiguous_repair) ... ok
+test_archive_primary_branch (test_runtime.RuntimeTests.test_archive_primary_branch) ... ok
+test_delegation_scoped (test_runtime.RuntimeTests.test_delegation_scoped) ... ok
+test_failed_repair_stays_unattempted (test_runtime.RuntimeTests.test_failed_repair_stays_unattempted) ... ok
+test_gate_revises (test_runtime.RuntimeTests.test_gate_revises) ... ok
+test_gate_withholds (test_runtime.RuntimeTests.test_gate_withholds) ... ok
+test_no_project_reflect (test_runtime.RuntimeTests.test_no_project_reflect) ... ok
+test_override (test_runtime.RuntimeTests.test_override) ... ok
+test_play (test_runtime.RuntimeTests.test_play) ... ok
+test_quote_ignored (test_runtime.RuntimeTests.test_quote_ignored) ... ok
+test_session_isolation (test_runtime.RuntimeTests.test_session_isolation) ... ok
+test_swap_and_restart (test_runtime.RuntimeTests.test_swap_and_restart) ... ok
+test_unretrieved_reference (test_runtime.RuntimeTests.test_unretrieved_reference) ... ok
+test_user_correction (test_runtime.RuntimeTests.test_user_correction) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.154s
+
+OK

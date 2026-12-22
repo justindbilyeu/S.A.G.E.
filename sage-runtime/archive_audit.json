@@ -1,0 +1,27 @@
+{
+  "conversations": 452,
+  "visible_text_records": {
+    "user": 7824,
+    "assistant": 7987
+  },
+  "user_cue_counts_nonexclusive": {
+    "open": 7412,
+    "execute": 366,
+    "reflect": 7,
+    "challenge": 3,
+    "repair": 8,
+    "confirm": 1,
+    "delegate": 30,
+    "play": 2
+  },
+  "user_messages_by_year_utc": {
+    "2023": 295,
+    "2025": 7246,
+    "2024": 39,
+    "2026": 244
+  },
+  "cooccurrences": {
+    "multiple": 5
+  },
+  "interpretation": "Lexical detector counts, not validated intent labels, human judgments or causal transition estimates. Quoted or pasted messages may still contaminate counts."
+}
